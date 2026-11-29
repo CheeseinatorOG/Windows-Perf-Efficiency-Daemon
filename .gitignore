@@ -1,0 +1,29 @@
+# --- Daemon Local Config & Runtime Logs ---
+# Prevents your personal saved preferences and log exports from being pushed
+daemon_config.json
+*.log
+
+# --- Python Bytecode & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+.venv/
+venv/
+env/
+
+# --- Packaging / Executable Builds (e.g., PyInstaller) ---
+build/
+dist/
+*.spec
+
+# --- IDE & Editor Settings ---
+.vscode/
+.idea/
+*.swp
+
+# --- Windows OS Clutter ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
